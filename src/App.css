@@ -1,0 +1,106 @@
+/* Importar una fuente moderna */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Fondo moderno con gradiente animado */
+.contenedor-principal {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(45deg, #0165c2 0%, #04b0db 99%, #039aff 100%);
+}
+
+/* Efecto Glassmorphism (Cristal) */
+.calculadora {
+  background: rgba(255, 255, 255, 0.25);
+  box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  width: 320px;
+  padding: 25px;
+}
+
+.pantalla {
+  background: rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  padding: 20px;
+  text-align: right;
+  margin-bottom: 20px;
+  min-height: 90px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.operacion-previa {
+  color: #555;
+  font-size: 14px;
+  min-height: 21px;
+}
+
+.valor-actual {
+  font-size: 36px;
+  font-weight: 600;
+  color: #333;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.teclado {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+
+/* Estilos de los botones */
+.boton {
+  background: rgba(255, 255, 255, 0.4);
+  border: none;
+  padding: 15px;
+  font-size: 20px;
+  font-weight: 600;
+  color: #333;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.boton:hover {
+  background: rgba(255, 255, 255, 0.8);
+  transform: translateY(-2px);
+}
+
+.boton:active {
+  transform: translateY(1px);
+}
+
+/* Botones especiales */
+.boton-operador {
+  background: rgba(100, 200, 150, 0.8);
+  color: white;
+}
+
+.boton-limpiar {
+  grid-column: span 3;
+  background: rgba(100, 200, 150, 0.8);
+  color: white;
+}
+
+.boton-cero {
+  grid-column: span 2;
+}
+
+.boton-igual {
+  background: rgba(2, 150, 76, 0.8);
+  color: white;
+}
